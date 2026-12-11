@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dados pessoais do cadastro (fotos e vetores dos rostos): não versionar
+dados/
+
+# Editores / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
